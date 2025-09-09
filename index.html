@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Boutique de musique en Ligne</title>
+
+    <!--Lien de connexion entre html et css -->
+    <link rel="stylesheet" href="style.css">
+    <!--Lien de connexion entre html et java -->
+    <script src="script.js" defer></script>
+
+
+</head>
+<body>
+<header>
+
+
+    <!-- Bannière Hero -->
+    <div class="hero">
+        <!-- Texte de la banniere -->
+        <div class="hero-text">
+            <h1>  ONLINE MUSIC STORE</h1>
+            <p><strong>Boutique de musique en Ligne</strong></p>
+        </div>
+    </div>
+    <!--Creation de boutons pour le fond d'ecran-->
+    <div class="bouton-ecran">
+        <button id="btn1">fond clair</button>
+        <button id="btn2">fond sombre</button>
+    </div>
+
+
+    <section>
+        <!-- Menu de navigation -->
+        <nav>
+            <a href="#about">À propos</a>
+            <a href="#articles">Articles</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </section>
+</header>
+
+<div id="À propos" class="A-propos">
+    <h2>À propos de la boutique</h2>
+</div>
+
+<div class="pro">
+    <p>Bienvenue chez <strong>MUSIC ONLINE SHOP</strong>, votre destination en ligne dédiée aux passionnés de musique.
+    </p>
+    <p>Nous proposons une sélection variée d’instruments de qualité, adaptés à tous les niveaux — du débutant curieux au
+        musicien confirmé.</p>
+    <p>Notre mission est simple : rendre la musique accessible, en vous offrant des produits fiables, des prix
+        transparents, et une expérience d’achat fluide.</p>
+</div>
+
+
+<!-- Section Articles -->
+<!---Conteneur pour flexbox dans html--->
+<section id="articles">
+    <div class="Mes-Articles">
+        <h2>Mes Articles</h2>
+    </div>
+
+    <section class="articles">
+        <!---Image 1--->
+        <article class="card">
+            <img src="images/Guitare-acoustique-1.png" alt="Guitare Acoustique">
+            <div class="card-content">
+                <h3 style=" color: #555 ; font-size: 0.95em;"> Guitare Acoustique </h3>
+                <p style=" color: #555 ; font-size: 0.95em;">Prix: 125000 frs CFA. </p>
+                <a href="#commander" class="btn">Commander</a>
+            </div>
+        </article>
+
+        <!---Image 2--->
+        <article class="card">
+            <img src="images/Guitare-basse-1.png" alt="Guitare Basse">
+            <div class="card-content">
+                <h3 style=" color: #555 ; font-size: 0.95em;"> Guitare Basse </h3>
+                <p style=" color: #555 ; font-size: 0.95em;"> Prix: 155000 frs CFA. </p>
+                <a href="#commander" class="btn">Commander</a>
+            </div>
+        </article>
+
+        <!---Image 3--->
+        <article class="card">
+            <img src="images/Batterie-1.jpg" alt="Batterie">
+            <div class="card-content">
+                <h3 style=" color: #555 ; font-size: 0.95em;">Batterie</h3>
+                <p style=" color: #555 ; font-size: 0.95em;">Prix: 375000 frs CFA.</p>
+                <a href="#commander" class="btn">Commander</a>
+            </div>
+        </article>
+
+        <!---Image 4--->
+        <article class="card">
+            <img src="images/piano-1.png" alt="Piano">
+            <div class="card-content">
+                <h3 style=" color: #555 ; font-size: 0.95em;">Piano</h3>
+                <p style=" color: #555 ; font-size: 0.95em;"> Prix: 175000 frs CFA.</p>
+                <a href="#commander" class="btn">Commander</a>
+            </div>
+        </article>
+        <!---Image 5--->
+        <article class="card">
+            <img src="images/Percussion.jpg" alt="Percussion Tumba">
+            <div class="card-content">
+                <h3 style=" color: #555 ; font-size: 0.95em;">Percussion Tumba</h3>
+                <p style=" color: #555 ; font-size: 0.95em;">Prix: 135000 frs CFA. </p>
+                <a href="#commander" class="btn">Commander</a>
+            </div>
+        </article>
+
+        <!---Image 6--->
+        <article class="card">
+            <img src="images/Percussion Africaine.png" alt="Percussion Africaine">
+            <div class="card-content">
+                <h3 style=" color: #555 ; font-size: 0.95em;">Percussion Africaine</h3>
+                <p style=" color: #555 ; font-size: 0.95em;">Prix: 75000 frs CFA.</p>
+                <a href="#commander" class="btn">Commander</a>
+            </div>
+        </article>
+
+    </section>
+
+    <div id="contact" class="Contactez-moi">
+        <h2>Contactez-moi</h2>
+    </div>
+    <!-- Validation du formulaire de contact -->
+        <div class="contact">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label style="color :blue" for="name"> name :</label>
+                    <input type="text" id="name" placeholder="Votre nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label style="color :blue" for="email">Email :</label>
+                    <input type="email" id="email" placeholder="Votre email" required>
+                </div>
+
+                <div class="form-group">
+                    <label style="color :blue" for="message">Message :</label>
+                    <textarea id="message" placeholder="Votre message" required></textarea>
+                </div>
+
+                <button type="submit">Envoyer</button>
+            </form>
+            <div id="confirmation"></div>
+        </div>
+
+
+    <!-- bouton de retour en haut -->
+
+    <button id="backToTop" style="display:none; position:fixed; bottom:20px; right:20px;">↑ Haut</button>
+
+
+    <!-- Pied de page -->
+    <footer>
+        &copy; 2025 KIENDREBEOGO Basnewende Emmanuel . Tous droits réservés.
+    </footer>
+</section>
+</body>
+</html>
