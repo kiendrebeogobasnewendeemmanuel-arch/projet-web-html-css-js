@@ -20,4 +20,4 @@ Mini boutique en ligne dédiée aux instruments de musique. Ce projet met en pra
 Ouvrir `index.html` dans un navigateur
 
 ## Auteur
-Kiendrebeogo Basnewende Emmanuel – L3 Développement Web
+Kiendrebeogo Basnewende Emmanuel – Etudiant en L3 Modelisation et simulation.
